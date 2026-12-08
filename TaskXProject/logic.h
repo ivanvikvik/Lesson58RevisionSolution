@@ -1,0 +1,1 @@
+﻿double* get_mark_statistics(int* marks, int count);
