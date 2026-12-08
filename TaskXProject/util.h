@@ -1,8 +1,9 @@
-﻿#include <Windows.h>
+﻿#pragma once
+
+#include <Windows.h>
 #include <iostream>
 #include <string>
 #include "logic.h"
-#define MARK_NUMBER 4
 
 using namespace std;
 
